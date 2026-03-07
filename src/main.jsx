@@ -19,6 +19,7 @@ const router = createBrowserRouter([
       {path: "Laptop", Component:Laptor}
     ]
   },
+  
   {
     path:"about",
     element: <div>About me here </div>
