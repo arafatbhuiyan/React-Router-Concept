@@ -10,6 +10,8 @@ const Header = () => {
           <NavLink to="/" className={({isActive}) => isActive ? 'text-amber-600' : ""}>Home</NavLink>
           <NavLink to="/mobile" className={({isActive}) => isActive ? 'text-amber-600' : ""} >Mobile</NavLink>
           <NavLink to="/laptop" className={({isActive}) => isActive ? 'text-amber-600' : ""}>Laptop</NavLink>
+          <NavLink to="/user" className={({isActive}) => isActive ? 'text-amber-600' : ""}>User</NavLink>
+          <NavLink to="/user2" className={({isActive}) => isActive ? 'text-amber-600' : ""}>User2</NavLink>
         </nav>
       </div>
     </div>
