@@ -10,6 +10,7 @@ import Mobiles from './Component/Mobile/Mobiles.jsx';
 import Laptor from './Component/Laptop/Laptor.jsx';
 import User from './Component/User/User.jsx';
 import Uaer2 from './Component/User2/Uaer2.jsx';
+import UserDrtiles from './Component/UserDetiles/UserDrtiles.jsx';
 
 
 const userPromiss = fetch('https://jsonplaceholder.typicode.com/users')
@@ -35,6 +36,10 @@ const router = createBrowserRouter([
           <Uaer2 userPromiss={userPromiss}></Uaer2>
           </Suspense>
           },
+          {
+            path:'user/:userId',
+            Component: UserDrtiles
+          }
     ]
   },
   

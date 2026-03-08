@@ -1,13 +1,16 @@
 import React from 'react';
 import { useLoaderData } from 'react-router';
+import UserSingle from '../UserSingle/UserSingle';
 
 const User = () => {
     const user = useLoaderData()
-    console.log(user);
+    
     
     return (
-        <div>
-            <h1 className=' text-4xl text-pink-600 text-center mt-4'>This is a User</h1>
+        <div className='mt-10 space-y-10'>
+            {
+                user.map(userSingle => <UserSingle key={userSingle.id} userSingle={userSingle}></UserSingle>)
+            }
         </div>
     );
 };
